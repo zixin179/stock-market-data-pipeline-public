@@ -1,0 +1,21 @@
+# Credentials
+.env
+.env.*
+!.env.example
+profiles.yml
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated files
+logs/
+data/
+target/
+dbt_packages/
+
+# macOS
+.DS_Store
