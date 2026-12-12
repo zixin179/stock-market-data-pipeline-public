@@ -1,0 +1,1769 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook xmlns:user="http://www.tableausoftware.com/xml/user" _.fcp.WorkbookFingerprinting.true...author-id="1f9ea6ff649ac256fa8f46253fc549625b90f386de6c06e60b360a9ea14355cf" _.fcp.WorkbookFingerprinting.true...creator-author-id="1f9ea6ff649ac256fa8f46253fc549625b90f386de6c06e60b360a9ea14355cf" _.fcp.WorkbookFingerprinting.true...creator-license-type="free" _.fcp.WorkbookFingerprinting.true...creator-machine-id="f7f57d577966eb0340e62494c18a829997074c23aecf271dab843b32d9747151" _.fcp.WorkbookFingerprinting.true...license-type="free" _.fcp.WorkbookFingerprinting.true...machine-id="f7f57d577966eb0340e62494c18a829997074c23aecf271dab843b32d9747151" original-version="18.1" source-build="2026.3.2 (20263.26.1120.1648)" source-platform="mac" version="18.1">
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <datasources>
+    <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA)" inline="true" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="YOUR_SNOWFLAKE_SERVER" name="snowflake.018ux721at6fdy1bbwp071q1q5ub">
+            <connection authentication="Username Password" class="snowflake" dbname="YOUR_DATABASE" max-varchar-size="" odbc-connect-string-extras="" one-time-sql="ALTER SESSION SET TIMEZONE = 'UTC'" schema="YOUR_SCHEMA" server="YOUR_SNOWFLAKE_SERVER" service="ACCOUNTADMIN" temp-table-detection="optimized" username="YOUR_SNOWFLAKE_USERNAME" warehouse="YOUR_WAREHOUSE" />
+          </named-connection>
+        </named-connections>
+        <relation type="collection">
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_CANDLESTICK" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_CANDLESTICK]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_KPI" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_KPI]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_TREECHART" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_TREECHART]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="SILVER_CLEAN_STOCK_QUOTES" table="[YOUR_DATABASE].[YOUR_SCHEMA].[SILVER_CLEAN_STOCK_QUOTES]" type="table" />
+        </relation>
+        <cols>
+          <map key="[AVG_PRICE]" value="[GOLD_TREECHART].[AVG_PRICE]" />
+          <map key="[CANDLE_CLOSE]" value="[GOLD_CANDLESTICK].[CANDLE_CLOSE]" />
+          <map key="[CANDLE_HIGH]" value="[GOLD_CANDLESTICK].[CANDLE_HIGH]" />
+          <map key="[CANDLE_LOW]" value="[GOLD_CANDLESTICK].[CANDLE_LOW]" />
+          <map key="[CANDLE_OPEN]" value="[GOLD_CANDLESTICK].[CANDLE_OPEN]" />
+          <map key="[CANDLE_TIME]" value="[GOLD_CANDLESTICK].[CANDLE_TIME]" />
+          <map key="[CHANGE_AMOUNT (GOLD_KPI)]" value="[GOLD_KPI].[CHANGE_AMOUNT]" />
+          <map key="[CHANGE_AMOUNT]" value="[SILVER_CLEAN_STOCK_QUOTES].[CHANGE_AMOUNT]" />
+          <map key="[CHANGE_PERCENT (GOLD_KPI)]" value="[GOLD_KPI].[CHANGE_PERCENT]" />
+          <map key="[CHANGE_PERCENT]" value="[SILVER_CLEAN_STOCK_QUOTES].[CHANGE_PERCENT]" />
+          <map key="[CURRENT_PRICE (GOLD_KPI)]" value="[GOLD_KPI].[CURRENT_PRICE]" />
+          <map key="[CURRENT_PRICE]" value="[SILVER_CLEAN_STOCK_QUOTES].[CURRENT_PRICE]" />
+          <map key="[DAY_HIGH]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_HIGH]" />
+          <map key="[DAY_LOW]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_LOW]" />
+          <map key="[DAY_OPEN]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_OPEN]" />
+          <map key="[FETCHED_AT]" value="[SILVER_CLEAN_STOCK_QUOTES].[FETCHED_AT]" />
+          <map key="[MARKET_TIMESTAMP]" value="[SILVER_CLEAN_STOCK_QUOTES].[MARKET_TIMESTAMP]" />
+          <map key="[PREV_CLOSE]" value="[SILVER_CLEAN_STOCK_QUOTES].[PREV_CLOSE]" />
+          <map key="[RELATIVE_VOLATILITY]" value="[GOLD_TREECHART].[RELATIVE_VOLATILITY]" />
+          <map key="[SYMBOL (GOLD_KPI)]" value="[GOLD_KPI].[SYMBOL]" />
+          <map key="[SYMBOL (GOLD_TREECHART)]" value="[GOLD_TREECHART].[SYMBOL]" />
+          <map key="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" value="[SILVER_CLEAN_STOCK_QUOTES].[SYMBOL]" />
+          <map key="[SYMBOL]" value="[GOLD_CANDLESTICK].[SYMBOL]" />
+          <map key="[TREND_LINE]" value="[GOLD_CANDLESTICK].[TREND_LINE]" />
+          <map key="[VOLATILITY]" value="[GOLD_TREECHART].[VOLATILITY]" />
+        </cols>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_TIME</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[CANDLE_TIME]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_TIME</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_DATE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_DATE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_LOW</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_LOW]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_LOW</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_HIGH</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_HIGH]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_HIGH</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_OPEN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_OPEN]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_OPEN</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_CLOSE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_CLOSE]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_CLOSE</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>TREND_LINE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TREND_LINE]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>TREND_LINE</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CURRENT_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CURRENT_PRICE (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CURRENT_PRICE</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_AMOUNT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_AMOUNT (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CHANGE_AMOUNT</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_PERCENT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_PERCENT (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CHANGE_PERCENT</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (GOLD_TREECHART)]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>AVG_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[AVG_PRICE]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>AVG_PRICE</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>VOLATILITY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VOLATILITY]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>VOLATILITY</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>RELATIVE_VOLATILITY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RELATIVE_VOLATILITY]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>RELATIVE_VOLATILITY</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CURRENT_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CURRENT_PRICE]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CURRENT_PRICE</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_HIGH</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_HIGH]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_HIGH</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_LOW</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_LOW]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_LOW</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_OPEN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_OPEN]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_OPEN</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>PREV_CLOSE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PREV_CLOSE]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>PREV_CLOSE</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_AMOUNT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_AMOUNT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CHANGE_AMOUNT</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_PERCENT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_PERCENT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CHANGE_PERCENT</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MARKET_TIMESTAMP</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[MARKET_TIMESTAMP]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>MARKET_TIMESTAMP</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_TIMESTAMP"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_TIMESTAMP"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FETCHED_AT</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[FETCHED_AT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>FETCHED_AT</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_TIMESTAMP"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_TIMESTAMP"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="Avg Price" datatype="real" name="[AVG_PRICE]" role="measure" type="quantitative" />
+      <column caption="Candle Close" datatype="real" name="[CANDLE_CLOSE]" role="measure" type="quantitative" />
+      <column caption="Candle High" datatype="real" name="[CANDLE_HIGH]" role="measure" type="quantitative" />
+      <column caption="Candle Low" datatype="real" name="[CANDLE_LOW]" role="measure" type="quantitative" />
+      <column caption="Candle Open" datatype="real" name="[CANDLE_OPEN]" role="measure" type="quantitative" />
+      <column caption="Candle Time" datatype="date" name="[CANDLE_TIME]" role="dimension" type="ordinal" />
+      <column caption="Change Amount (Gold Kpi)" datatype="real" name="[CHANGE_AMOUNT (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Change Amount" datatype="real" name="[CHANGE_AMOUNT]" role="measure" type="quantitative" />
+      <column caption="Change Percent (Gold Kpi)" datatype="real" name="[CHANGE_PERCENT (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Change Percent" datatype="real" name="[CHANGE_PERCENT]" role="measure" type="quantitative" />
+      <column caption="Current Price (Gold Kpi)" datatype="real" name="[CURRENT_PRICE (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Current Price" datatype="real" name="[CURRENT_PRICE]" role="measure" type="quantitative" />
+      <column caption="Wick Length" datatype="real" name="[Calculation_1223832611356672]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="[CANDLE_HIGH] - [CANDLE_LOW]" />
+      </column>
+      <column caption="body base" datatype="real" name="[Calculation_1223832612294657]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="MIN([CANDLE_OPEN], [CANDLE_CLOSE])" />
+      </column>
+      <column caption="body length" datatype="real" name="[Calculation_1223832612368386]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="ABS([CANDLE_CLOSE] - [CANDLE_OPEN])" />
+      </column>
+      <column caption="Day High" datatype="real" name="[DAY_HIGH]" role="dimension" type="quantitative" />
+      <column caption="Day Low" datatype="real" name="[DAY_LOW]" role="dimension" type="quantitative" />
+      <column caption="Day Open" datatype="real" name="[DAY_OPEN]" role="dimension" type="quantitative" />
+      <column caption="Fetched At" datatype="datetime" name="[FETCHED_AT]" role="dimension" type="ordinal" />
+      <column caption="Market Timestamp" datatype="datetime" name="[MARKET_TIMESTAMP]" role="dimension" type="ordinal" />
+      <column caption="Prev Close" datatype="real" name="[PREV_CLOSE]" role="measure" type="quantitative" />
+      <column caption="Relative Volatility" datatype="real" name="[RELATIVE_VOLATILITY]" role="measure" type="quantitative" />
+      <column caption="Symbol (Gold Kpi)" datatype="string" name="[SYMBOL (GOLD_KPI)]" role="dimension" type="nominal" />
+      <column caption="Symbol (Gold Treechart)" datatype="string" name="[SYMBOL (GOLD_TREECHART)]" role="dimension" type="nominal" />
+      <column caption="Symbol (Silver Clean Stock Quotes)" datatype="string" name="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" role="dimension" type="nominal" />
+      <column caption="Symbol" datatype="string" name="[SYMBOL]" role="dimension" type="nominal" />
+      <column caption="Trend Line" datatype="real" name="[TREND_LINE]" role="measure" type="quantitative" />
+      <column caption="Volatility" datatype="real" name="[VOLATILITY]" role="measure" type="quantitative" />
+      <column caption="GOLD_CANDLESTICK" datatype="table" name="[__tableau_internal_object_id__].[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]" role="measure" type="quantitative" />
+      <column caption="GOLD_KPI" datatype="table" name="[__tableau_internal_object_id__].[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]" role="measure" type="quantitative" />
+      <column caption="GOLD_TREECHART" datatype="table" name="[__tableau_internal_object_id__].[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]" role="measure" type="quantitative" />
+      <column caption="SILVER_CLEAN_STOCK_QUOTES" datatype="table" name="[__tableau_internal_object_id__].[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;Singapore&quot;" />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption="GOLD_CANDLESTICK" id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_CANDLESTICK" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_CANDLESTICK]" type="table" />
+            </properties>
+          </object>
+          <object caption="GOLD_KPI" id="GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_KPI" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_KPI]" type="table" />
+            </properties>
+          </object>
+          <object caption="GOLD_TREECHART" id="GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="GOLD_TREECHART" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_TREECHART]" type="table" />
+            </properties>
+          </object>
+          <object caption="SILVER_CLEAN_STOCK_QUOTES" id="SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub" name="SILVER_CLEAN_STOCK_QUOTES" table="[YOUR_DATABASE].[YOUR_SCHEMA].[SILVER_CLEAN_STOCK_QUOTES]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (GOLD_KPI)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430" />
+          </relationship>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (GOLD_TREECHART)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B" />
+          </relationship>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29" />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+    <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA) (2)" inline="true" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="YOUR_SNOWFLAKE_SERVER" name="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)">
+            <connection authentication="Username Password" class="snowflake" dbname="YOUR_DATABASE" max-varchar-size="" odbc-connect-string-extras="" one-time-sql="ALTER SESSION SET TIMEZONE = 'UTC'" schema="YOUR_SCHEMA" server="YOUR_SNOWFLAKE_SERVER" service="ACCOUNTADMIN" temp-table-detection="optimized" username="YOUR_SNOWFLAKE_USERNAME" warehouse="YOUR_WAREHOUSE" />
+          </named-connection>
+        </named-connections>
+        <relation type="collection">
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_CANDLESTICK" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_CANDLESTICK]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_KPI" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_KPI]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_TREECHART" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_TREECHART]" type="table" />
+          <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="SILVER_CLEAN_STOCK_QUOTES" table="[YOUR_DATABASE].[YOUR_SCHEMA].[SILVER_CLEAN_STOCK_QUOTES]" type="table" />
+        </relation>
+        <cols>
+          <map key="[AVG_PRICE]" value="[GOLD_TREECHART].[AVG_PRICE]" />
+          <map key="[CANDLE_CLOSE]" value="[GOLD_CANDLESTICK].[CANDLE_CLOSE]" />
+          <map key="[CANDLE_HIGH]" value="[GOLD_CANDLESTICK].[CANDLE_HIGH]" />
+          <map key="[CANDLE_LOW]" value="[GOLD_CANDLESTICK].[CANDLE_LOW]" />
+          <map key="[CANDLE_OPEN]" value="[GOLD_CANDLESTICK].[CANDLE_OPEN]" />
+          <map key="[CANDLE_TIME]" value="[GOLD_CANDLESTICK].[CANDLE_TIME]" />
+          <map key="[CHANGE_AMOUNT (GOLD_KPI)]" value="[GOLD_KPI].[CHANGE_AMOUNT]" />
+          <map key="[CHANGE_AMOUNT]" value="[SILVER_CLEAN_STOCK_QUOTES].[CHANGE_AMOUNT]" />
+          <map key="[CHANGE_PERCENT (GOLD_KPI)]" value="[GOLD_KPI].[CHANGE_PERCENT]" />
+          <map key="[CHANGE_PERCENT]" value="[SILVER_CLEAN_STOCK_QUOTES].[CHANGE_PERCENT]" />
+          <map key="[CURRENT_PRICE (GOLD_KPI)]" value="[GOLD_KPI].[CURRENT_PRICE]" />
+          <map key="[CURRENT_PRICE]" value="[SILVER_CLEAN_STOCK_QUOTES].[CURRENT_PRICE]" />
+          <map key="[DAY_HIGH]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_HIGH]" />
+          <map key="[DAY_LOW]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_LOW]" />
+          <map key="[DAY_OPEN]" value="[SILVER_CLEAN_STOCK_QUOTES].[DAY_OPEN]" />
+          <map key="[FETCHED_AT]" value="[SILVER_CLEAN_STOCK_QUOTES].[FETCHED_AT]" />
+          <map key="[MARKET_TIMESTAMP]" value="[SILVER_CLEAN_STOCK_QUOTES].[MARKET_TIMESTAMP]" />
+          <map key="[PREV_CLOSE]" value="[SILVER_CLEAN_STOCK_QUOTES].[PREV_CLOSE]" />
+          <map key="[RELATIVE_VOLATILITY]" value="[GOLD_TREECHART].[RELATIVE_VOLATILITY]" />
+          <map key="[SYMBOL (GOLD_KPI)]" value="[GOLD_KPI].[SYMBOL]" />
+          <map key="[SYMBOL (GOLD_TREECHART)]" value="[GOLD_TREECHART].[SYMBOL]" />
+          <map key="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" value="[SILVER_CLEAN_STOCK_QUOTES].[SYMBOL]" />
+          <map key="[SYMBOL]" value="[GOLD_CANDLESTICK].[SYMBOL]" />
+          <map key="[TREND_LINE]" value="[GOLD_CANDLESTICK].[TREND_LINE]" />
+          <map key="[VOLATILITY]" value="[GOLD_TREECHART].[VOLATILITY]" />
+        </cols>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_TIME</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[CANDLE_TIME]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_TIME</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_DATE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_DATE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_LOW</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_LOW]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_LOW</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_HIGH</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_HIGH]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_HIGH</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_OPEN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_OPEN]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_OPEN</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CANDLE_CLOSE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CANDLE_CLOSE]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>CANDLE_CLOSE</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>TREND_LINE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TREND_LINE]</local-name>
+            <parent-name>[GOLD_CANDLESTICK]</parent-name>
+            <remote-alias>TREND_LINE</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CURRENT_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CURRENT_PRICE (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CURRENT_PRICE</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_AMOUNT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_AMOUNT (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CHANGE_AMOUNT</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_PERCENT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_PERCENT (GOLD_KPI)]</local-name>
+            <parent-name>[GOLD_KPI]</parent-name>
+            <remote-alias>CHANGE_PERCENT</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (GOLD_TREECHART)]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>AVG_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[AVG_PRICE]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>AVG_PRICE</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>VOLATILITY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VOLATILITY]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>VOLATILITY</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>RELATIVE_VOLATILITY</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RELATIVE_VOLATILITY]</local-name>
+            <parent-name>[GOLD_TREECHART]</parent-name>
+            <remote-alias>RELATIVE_VOLATILITY</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SYMBOL</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>SYMBOL</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8000</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="binary" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_VARCHAR"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_CHAR"</attribute>
+              <attribute datatype="string" name="TypeIsVarchar">"true"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CURRENT_PRICE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CURRENT_PRICE]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CURRENT_PRICE</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_HIGH</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_HIGH]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_HIGH</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_LOW</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_LOW]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_LOW</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DAY_OPEN</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[DAY_OPEN]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>DAY_OPEN</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>PREV_CLOSE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PREV_CLOSE]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>PREV_CLOSE</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_AMOUNT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_AMOUNT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CHANGE_AMOUNT</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CHANGE_PERCENT</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CHANGE_PERCENT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>CHANGE_PERCENT</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_DOUBLE"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_DOUBLE"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MARKET_TIMESTAMP</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[MARKET_TIMESTAMP]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>MARKET_TIMESTAMP</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_TIMESTAMP"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_TIMESTAMP"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FETCHED_AT</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[FETCHED_AT]</local-name>
+            <parent-name>[SILVER_CLEAN_STOCK_QUOTES]</parent-name>
+            <remote-alias>FETCHED_AT</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"SQL_TYPE_TIMESTAMP"</attribute>
+              <attribute datatype="string" name="DebugWireType">"SQL_C_TYPE_TIMESTAMP"</attribute>
+            </attributes>
+            <object-id>[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column caption="Avg Price" datatype="real" name="[AVG_PRICE]" role="measure" type="quantitative" />
+      <column caption="Candle Close" datatype="real" name="[CANDLE_CLOSE]" role="measure" type="quantitative" />
+      <column caption="Candle High" datatype="real" name="[CANDLE_HIGH]" role="measure" type="quantitative" />
+      <column caption="Candle Low" datatype="real" name="[CANDLE_LOW]" role="measure" type="quantitative" />
+      <column caption="Candle Open" datatype="real" name="[CANDLE_OPEN]" role="measure" type="quantitative" />
+      <column caption="Candle Time" datatype="date" name="[CANDLE_TIME]" role="dimension" type="ordinal" />
+      <column caption="Change Amount (Gold Kpi)" datatype="real" name="[CHANGE_AMOUNT (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Change Amount" datatype="real" name="[CHANGE_AMOUNT]" role="measure" type="quantitative" />
+      <column caption="Change Percent (Gold Kpi)" datatype="real" name="[CHANGE_PERCENT (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Change Percent" datatype="real" name="[CHANGE_PERCENT]" role="measure" type="quantitative" />
+      <column caption="Current Price (Gold Kpi)" datatype="real" default-format="$0.00" name="[CURRENT_PRICE (GOLD_KPI)]" role="measure" type="quantitative" />
+      <column caption="Current Price" datatype="real" default-format="$0.00" name="[CURRENT_PRICE]" role="measure" type="quantitative" />
+      <column caption="Wick Length" datatype="real" name="[Calculation_1223832611356672]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="[CANDLE_HIGH] - [CANDLE_LOW]" />
+      </column>
+      <column caption="body base" datatype="real" name="[Calculation_1223832612294657]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="MIN([CANDLE_OPEN], [CANDLE_CLOSE])" />
+      </column>
+      <column caption="body length" datatype="real" name="[Calculation_1223832612368386]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="ABS([CANDLE_CLOSE] - [CANDLE_OPEN])" />
+      </column>
+      <column caption="Change vs previous close" datatype="real" default-format="p0.00%" name="[Change vs previous close]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="[CHANGE_PERCENT (GOLD_KPI)] / 100" />
+      </column>
+      <column caption="Day High" datatype="real" name="[DAY_HIGH]" role="dimension" type="quantitative" />
+      <column caption="Day Low" datatype="real" name="[DAY_LOW]" role="dimension" type="quantitative" />
+      <column caption="Day Open" datatype="real" name="[DAY_OPEN]" role="dimension" type="quantitative" />
+      <column caption="Fetched At" datatype="datetime" name="[FETCHED_AT]" role="dimension" type="ordinal" />
+      <column caption="Market Timestamp" datatype="datetime" name="[MARKET_TIMESTAMP]" role="dimension" type="ordinal" />
+      <column caption="Minutes since ingestion" datatype="real" default-format="0.0" name="[Minutes since ingestion]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="RAWSQL_REAL(&quot;DATEDIFF('second', %1::TIMESTAMP_NTZ, CONVERT_TIMEZONE('UTC', CURRENT_TIMESTAMP())::TIMESTAMP_NTZ) / 60.0&quot;, [FETCHED_AT])" />
+      </column>
+      <column caption="Prev Close" datatype="real" name="[PREV_CLOSE]" role="measure" type="quantitative" />
+      <column caption="Previous close = 100" datatype="real" name="[Previous close = 100]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF [PREV_CLOSE] &gt; 0 THEN 100 * [CURRENT_PRICE] / [PREV_CLOSE] END" />
+      </column>
+      <column caption="Price direction" datatype="string" name="[Price direction]" role="dimension" type="nominal">
+        <calculation class="tableau" formula="IF [CHANGE_PERCENT (GOLD_KPI)] &gt; 0 THEN &quot;Up&quot; ELSEIF [CHANGE_PERCENT (GOLD_KPI)] &lt; 0 THEN &quot;Down&quot; ELSE &quot;Flat&quot; END" />
+      </column>
+      <column caption="Relative Volatility" datatype="real" default-format="p0.00%" name="[RELATIVE_VOLATILITY]" role="measure" type="quantitative" />
+      <column caption="Symbol (Gold Kpi)" datatype="string" name="[SYMBOL (GOLD_KPI)]" role="dimension" type="nominal" />
+      <column caption="Symbol (Gold Treechart)" datatype="string" name="[SYMBOL (GOLD_TREECHART)]" role="dimension" type="nominal" />
+      <column caption="Symbol (Silver Clean Stock Quotes)" datatype="string" name="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" role="dimension" type="nominal" />
+      <column caption="Symbol" datatype="string" name="[SYMBOL]" role="dimension" type="nominal" />
+      <column caption="Trend Line" datatype="real" name="[TREND_LINE]" role="measure" type="quantitative" />
+      <column caption="Volatility" datatype="real" name="[VOLATILITY]" role="measure" type="quantitative" />
+      <column caption="GOLD_CANDLESTICK" datatype="table" name="[__tableau_internal_object_id__].[GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4]" role="measure" type="quantitative" />
+      <column caption="GOLD_KPI" datatype="table" name="[__tableau_internal_object_id__].[GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430]" role="measure" type="quantitative" />
+      <column caption="GOLD_TREECHART" datatype="table" name="[__tableau_internal_object_id__].[GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B]" role="measure" type="quantitative" />
+      <column caption="SILVER_CLEAN_STOCK_QUOTES" datatype="table" name="[__tableau_internal_object_id__].[SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;Singapore&quot;" />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption="GOLD_CANDLESTICK" id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_CANDLESTICK" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_CANDLESTICK]" type="table" />
+            </properties>
+          </object>
+          <object caption="GOLD_KPI" id="GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_KPI" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_KPI]" type="table" />
+            </properties>
+          </object>
+          <object caption="GOLD_TREECHART" id="GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="GOLD_TREECHART" table="[YOUR_DATABASE].[YOUR_SCHEMA].[GOLD_TREECHART]" type="table" />
+            </properties>
+          </object>
+          <object caption="SILVER_CLEAN_STOCK_QUOTES" id="SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29">
+            <properties context="">
+              <relation connection="snowflake.018ux721at6fdy1bbwp071q1q5ub (copy)" name="SILVER_CLEAN_STOCK_QUOTES" table="[YOUR_DATABASE].[YOUR_SCHEMA].[SILVER_CLEAN_STOCK_QUOTES]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (GOLD_KPI)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="GOLD_KPI (YOUR_DATABASE.GOLD_KPI)_00F6BDB52A5E40D3B37AA91043CFD430" />
+          </relationship>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (GOLD_TREECHART)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="GOLD_TREECHART (YOUR_DATABASE.GOLD_TREECHART)_F547BB520F8E49C1921D6359E6FF351B" />
+          </relationship>
+          <relationship>
+            <expression op="=">
+              <expression op="[SYMBOL]" />
+              <expression op="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" />
+            </expression>
+            <first-end-point object-id="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK)_567F18EBCF5441CBA75765619E2646E4" />
+            <second-end-point object-id="SILVER_CLEAN_STOCK_QUOTES (YOUR_DATABASE.SILVER_CLEAN_STOCK_QUOTES)_06853D1DD5F345CB8B6861489353CA29" />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="01 Latest quotes">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#142d4e" fontname="Arial" fontsize="13">01 Latest quotes</run>
+            <run fontcolor="#65758b" fontname="Arial" fontsize="9">
+Latest captured quote · USD</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA) (2)" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)" />
+          </datasources>
+          <datasource-dependencies datasource="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)">
+            <column caption="Current Price (Gold Kpi)" datatype="real" default-format="$0.00" name="[CURRENT_PRICE (GOLD_KPI)]" role="measure" type="quantitative" />
+            <column caption="Symbol" datatype="string" name="[SYMBOL (GOLD_KPI)]" role="dimension" type="nominal" />
+            <column-instance column="[CURRENT_PRICE (GOLD_KPI)]" derivation="Min" name="[min:CURRENT_PRICE (GOLD_KPI):qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SYMBOL (GOLD_KPI)]" derivation="None" name="[none:SYMBOL (GOLD_KPI):nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="table">
+            <format attr="font-family" value="Arial" />
+            <format attr="font-size" value="10" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="text-format" field="[CURRENT_PRICE (GOLD_KPI)]" value="n2" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="text-format" field="[CURRENT_PRICE (GOLD_KPI)]" value="n2" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="text-format" field="[CURRENT_PRICE (GOLD_KPI)]" value="n2" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[min:CURRENT_PRICE (GOLD_KPI):qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#457BCE" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="font-size" value="20" />
+                <format attr="font-weight" value="bold" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:SYMBOL (GOLD_KPI):nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid="{559C6DE5-BD06-410B-92C7-B9B68F7B2464}" />
+    </worksheet>
+    <worksheet name="02 Daily move">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#142d4e" fontname="Arial" fontsize="13">02 Daily move</run>
+            <run fontcolor="#65758b" fontname="Arial" fontsize="9">
+Change vs previous close · not portfolio return</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA) (2)" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)" />
+          </datasources>
+          <datasource-dependencies datasource="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)">
+            <column caption="Change Percent (Gold Kpi)" datatype="real" name="[CHANGE_PERCENT (GOLD_KPI)]" role="measure" type="quantitative" />
+            <column caption="Change vs previous close" datatype="real" default-format="p0.00%" name="[Change vs previous close]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="[CHANGE_PERCENT (GOLD_KPI)] / 100" />
+            </column>
+            <column caption="Price direction" datatype="string" name="[Price direction]" role="dimension" type="nominal">
+              <calculation class="tableau" formula="IF [CHANGE_PERCENT (GOLD_KPI)] &gt; 0 THEN &quot;Up&quot; ELSEIF [CHANGE_PERCENT (GOLD_KPI)] &lt; 0 THEN &quot;Down&quot; ELSE &quot;Flat&quot; END" />
+            </column>
+            <column caption="Symbol" datatype="string" name="[SYMBOL (GOLD_KPI)]" role="dimension" type="nominal" />
+            <column-instance column="[Change vs previous close]" derivation="Min" name="[min:Change vs previous close:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Price direction]" derivation="None" name="[none:Price direction:nk]" pivot="key" type="nominal" />
+            <column-instance column="[SYMBOL (GOLD_KPI)]" derivation="None" name="[none:SYMBOL (GOLD_KPI):nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="table">
+            <format attr="font-family" value="Arial" />
+            <format attr="font-size" value="10" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:Price direction:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#457BCE" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:SYMBOL (GOLD_KPI):nk]</rows>
+        <cols>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[min:Change vs previous close:qk]</cols>
+      </table>
+      <simple-id uuid="{8E5D9608-87E2-4AD1-A84F-9722B44F311A}" />
+    </worksheet>
+    <worksheet name="03 Relative price path">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#142d4e" fontname="Arial" fontsize="13">03 Relative price path</run>
+            <run fontcolor="#65758b" fontname="Arial" fontsize="9">
+Previous close = 100 · captured time (UTC); flat lines can mean a closed market</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA) (2)" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)" />
+          </datasources>
+          <datasource-dependencies datasource="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)">
+            <column caption="Current Price" datatype="real" default-format="$0.00" name="[CURRENT_PRICE]" role="measure" type="quantitative" />
+            <column caption="Captured at (UTC)" datatype="datetime" name="[FETCHED_AT]" role="dimension" type="ordinal" />
+            <column caption="Prev Close" datatype="real" name="[PREV_CLOSE]" role="measure" type="quantitative" />
+            <column caption="Previous close = 100" datatype="real" name="[Previous close = 100]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="IF [PREV_CLOSE] &gt; 0 THEN 100 * [CURRENT_PRICE] / [PREV_CLOSE] END" />
+            </column>
+            <column caption="Symbol" datatype="string" name="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" role="dimension" type="nominal" />
+            <column-instance column="[Previous close = 100]" derivation="Avg" name="[avg:Previous close = 100:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[FETCHED_AT]" derivation="None" name="[none:FETCHED_AT:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" derivation="None" name="[none:SYMBOL (SILVER_CLEAN_STOCK_QUOTES):nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="table">
+            <format attr="font-family" value="Arial" />
+            <format attr="font-size" value="10" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#149D92" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:SYMBOL (SILVER_CLEAN_STOCK_QUOTES):nk] * [federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[avg:Previous close = 100:qk])</rows>
+        <cols>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:FETCHED_AT:qk]</cols>
+      </table>
+      <simple-id uuid="{78F53EC3-9A41-479A-8CA4-2F3F709DCDC0}" />
+    </worksheet>
+    <worksheet name="04 Last ingested">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#142d4e" fontname="Arial" fontsize="13">04 Last ingested</run>
+            <run fontcolor="#65758b" fontname="Arial" fontsize="9">
+Latest captured timestamp · Snowflake session time</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA) (2)" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)" />
+          </datasources>
+          <datasource-dependencies datasource="federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)">
+            <column caption="Fetched At" datatype="datetime" name="[FETCHED_AT]" role="dimension" type="ordinal" />
+            <column caption="Symbol" datatype="string" name="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" role="dimension" type="nominal" />
+            <column-instance column="[FETCHED_AT]" derivation="Max" name="[max:FETCHED_AT:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SYMBOL (SILVER_CLEAN_STOCK_QUOTES)]" derivation="None" name="[none:SYMBOL (SILVER_CLEAN_STOCK_QUOTES):nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="table">
+            <format attr="font-family" value="Arial" />
+            <format attr="font-size" value="10" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[max:FETCHED_AT:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#457BCE" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="font-size" value="11" />
+                <format attr="font-weight" value="bold" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b (copy)].[none:SYMBOL (SILVER_CLEAN_STOCK_QUOTES):nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid="{69B0306A-5F20-453B-B891-CDE3681FE464}" />
+    </worksheet>
+    <worksheet name="Candlestick">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="GOLD_CANDLESTICK (YOUR_DATABASE.GOLD_CANDLESTICK) (YOUR_SCHEMA)" name="federated.01l4m5x1cgvl8a18u9i7r0zjat3b" />
+          </datasources>
+          <datasource-dependencies datasource="federated.01l4m5x1cgvl8a18u9i7r0zjat3b">
+            <column caption="Candle Close" datatype="real" name="[CANDLE_CLOSE]" role="measure" type="quantitative" />
+            <column caption="Candle High" datatype="real" name="[CANDLE_HIGH]" role="measure" type="quantitative" />
+            <column caption="Candle Low" datatype="real" name="[CANDLE_LOW]" role="measure" type="quantitative" />
+            <column caption="Candle Open" datatype="real" name="[CANDLE_OPEN]" role="measure" type="quantitative" />
+            <column caption="Candle Time" datatype="date" name="[CANDLE_TIME]" role="dimension" type="ordinal" />
+            <column caption="Wick Length" datatype="real" name="[Calculation_1223832611356672]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="[CANDLE_HIGH] - [CANDLE_LOW]" />
+            </column>
+            <column caption="body base" datatype="real" name="[Calculation_1223832612294657]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="MIN([CANDLE_OPEN], [CANDLE_CLOSE])" />
+            </column>
+            <column caption="body length" datatype="real" name="[Calculation_1223832612368386]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="ABS([CANDLE_CLOSE] - [CANDLE_OPEN])" />
+            </column>
+            <column caption="Symbol" datatype="string" name="[SYMBOL]" role="dimension" type="nominal" />
+            <column-instance column="[CANDLE_LOW]" derivation="Min" name="[min:CANDLE_LOW:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_1223832612294657]" derivation="Min" name="[min:Calculation_1223832612294657:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_1223832612368386]" derivation="Min" name="[min:Calculation_1223832612368386:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[CANDLE_TIME]" derivation="None" name="[none:CANDLE_TIME:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[SYMBOL]" derivation="None" name="[none:SYMBOL:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Calculation_1223832611356672]" derivation="Sum" name="[sum:Calculation_1223832611356672:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[none:SYMBOL:nk]">
+            <groupfilter function="union" user:ui-domain="database" user:ui-enumeration="inclusive" user:ui-marker="enumerate">
+              <groupfilter function="member" level="[none:SYMBOL:nk]" member="&quot;AAPL&quot;" />
+              <groupfilter function="member" level="[none:SYMBOL:nk]" member="&quot;AMZN&quot;" />
+              <groupfilter function="member" level="[none:SYMBOL:nk]" member="&quot;GOOGL&quot;" />
+              <groupfilter function="member" level="[none:SYMBOL:nk]" member="&quot;MSFT&quot;" />
+              <groupfilter function="member" level="[none:SYMBOL:nk]" member="&quot;TSLA&quot;" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[none:SYMBOL:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" domain-expand="false" field="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:CANDLE_LOW:qk]" field-type="quantitative" scope="rows" type="space" />
+            <encoding attr="space" class="0" field="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:Calculation_1223832612294657:qk]" field-type="quantitative" fold="true" scope="rows" type="space" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="GanttBar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[:Measure Names]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="0.76861876249313354" />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id="1" selection-relaxation-option="selection-relaxation-allow" y-axis-name="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:Calculation_1223832612294657:qk]">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="GanttBar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <size column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:Calculation_1223832612368386:qk]" />
+              <color column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[:Measure Names]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="1.2853591442108154" />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id="2" selection-relaxation-option="selection-relaxation-allow" y-axis-name="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:CANDLE_LOW:qk]">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="GanttBar" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <size column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[sum:Calculation_1223832611356672:qk]" />
+              <color column="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[:Measure Names]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="0.76861876249313354" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:CANDLE_LOW:qk] + [federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[min:Calculation_1223832612294657:qk])</rows>
+        <cols>([federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[none:SYMBOL:nk] * [federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[none:CANDLE_TIME:qk])</cols>
+      </table>
+      <simple-id uuid="{57627C74-A96A-4084-A0BD-3075B8A99585}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder="true" name="MARKET / PULSE">
+      <style>
+        <style-rule element="dashboard">
+          <format attr="background-color" value="#F3F6FA" />
+        </style-rule>
+        <style-rule element="dash-subtitle">
+          <format attr="background-color" value="#ffffff" />
+        </style-rule>
+      </style>
+      <size maxheight="1000" maxwidth="1280" minheight="1000" minwidth="1280" />
+      <zones>
+        <zone h="6600" id="1" type-v2="text" w="97500" x="1250" y="1200">
+          <formatted-text>
+            <run bold="true" fontcolor="#ffffff" fontname="Arial" fontsize="26">MARKET / PULSE</run>
+          </formatted-text>
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#142d4e" />
+          </zone-style>
+        </zone>
+        <zone h="4600" id="2" type-v2="text" w="97500" x="1250" y="8400">
+          <formatted-text>
+            <run bold="false" fontcolor="#142d4e" fontname="Arial" fontsize="11">WATCHLIST  ·  AAPL / AMZN / GOOGL / MSFT / TSLA  ·  Captured quotes, not tick-by-tick prices</run>
+          </formatted-text>
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#f3f6fa" />
+          </zone-style>
+        </zone>
+        <zone h="27000" id="3" name="01 Latest quotes" w="23750" x="1250" y="14200">
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#ffffff" />
+          </zone-style>
+        </zone>
+        <zone h="27000" id="4" name="02 Daily move" w="38438" x="25938" y="14200">
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#ffffff" />
+          </zone-style>
+        </zone>
+        <zone h="27000" id="5" name="04 Last ingested" w="33438" x="65312" y="14200">
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#ffffff" />
+          </zone-style>
+        </zone>
+        <zone h="50000" id="6" name="03 Relative price path" w="97500" x="1250" y="42600">
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#ffffff" />
+          </zone-style>
+        </zone>
+        <zone h="4800" id="7" type-v2="text" w="97500" x="1250" y="94000">
+          <formatted-text>
+            <run bold="false" fontcolor="#142d4e" fontname="Arial" fontsize="10">Price path uses the previous close on each quote date; it is not a cumulative return series. Refresh to request new data.</run>
+          </formatted-text>
+          <zone-style>
+            <format attr="border-color" value="#e3eaf2" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="1" />
+            <format attr="margin" value="8" />
+            <format attr="padding" value="12" />
+            <format attr="background-color" value="#f3f6fa" />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid="{3AEAF0DD-1854-4737-9BFE-7A29D0741344}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="51">
+    <window class="worksheet" name="Candlestick">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card pane-specification-id="2" param="[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[:Measure Names]" type="color" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[none:SYMBOL:nk]</field>
+            <field>[federated.01l4m5x1cgvl8a18u9i7r0zjat3b].[yr:CANDLE_TIME:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{35601634-2671-4B60-9E98-7035A07FADA3}" />
+    </window>
+    <window class="worksheet" name="01 Latest quotes" hidden="true">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{02D964C3-83A1-429C-BE3A-17425411EC8B}" />
+    </window>
+    <window class="worksheet" name="02 Daily move" hidden="true">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{ED696C0F-6195-453E-9F46-41D796DB3793}" />
+    </window>
+    <window class="worksheet" name="03 Relative price path" hidden="true">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{27C6B23E-C14F-483B-B3EC-58258C344925}" />
+    </window>
+    <window class="worksheet" name="04 Last ingested" hidden="true">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+      <simple-id uuid="{1FBF0B73-2F07-450A-8F2B-9778AEAD422B}" />
+    </window>
+    <window class="dashboard" maximized="true" name="MARKET / PULSE">
+      <viewpoints>
+        <viewpoint name="01 Latest quotes">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="02 Daily move">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="03 Relative price path">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="04 Last ingested">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="6" />
+      <simple-id uuid="{F15BB8A0-FE4B-45B4-A5C1-64D8F7FFC183}" />
+    </window>
+  </windows>
+</workbook>
