@@ -39,7 +39,7 @@ while True:
         if quote:
             producer.send('stock-quotes', value=quote)
             print(f"Sent data for {symbol}: {quote}")
-            time.sleep(6)  # Sleep for 6 seconds to avoid hitting the API rate limit 
+        time.sleep(2)  # Wait after every request, including failed requests.
 
 
 
