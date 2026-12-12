@@ -8,6 +8,14 @@ The project tracks **AAPL, AMZN, GOOGL, MSFT, and TSLA**, supporting latest-pric
 
 🛠️ **Skills demonstrated:** **Python · SQL · REST API Integration · Kafka Streaming · S3-Compatible Storage · ETL/ELT · Airflow Orchestration · Snowflake · dbt Data Modeling · Docker Compose · Tableau Visualization**
 
+## 📊 Tableau Dashboard
+
+![Market Pulse Tableau dashboard showing latest quotes, daily price changes, capture timestamps, and relative price paths for five stocks](docs/images/market-pulse.png)
+
+**Market / Pulse** displays the latest captured quotes, changes versus the previous close, latest capture timestamps, and price paths indexed to the previous close (= 100). This is a static screenshot of sampled data; flat paths can occur when quotes remain unchanged.
+
+[Open the Tableau workbook](tableau/stock_market_dashboard.twb). Configure your own Snowflake connection to explore the dashboard.
+
 ## 🏗️ Architecture
 
 ```mermaid
